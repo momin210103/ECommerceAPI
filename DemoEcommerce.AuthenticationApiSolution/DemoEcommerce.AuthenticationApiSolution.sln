@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationApi.Domain", "AuthenticationApi.Domain\AuthenticationApi.Domain.csproj", "{3441A6E6-AA6A-4215-A76D-F93238CD3AFB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationApi.Application", "AuthenticationApi.Application\AuthenticationApi.Application.csproj", "{3CE5546E-16FB-4220-8B9E-7DD9900BD978}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationApi.Infrastructure", "AuthenticationApi.Infrastructure\AuthenticationApi.Infrastructure.csproj", "{11944936-46C5-493E-9062-8EE75CF749B7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eCommerce.SharedLibrary", "..\Ecommerce\eCommerce.SharedLibrary\eCommerce.SharedLibrary.csproj", "{BD1A15DD-7C22-2596-808B-EFEA5E134448}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationApi.Presentation", "AuthenticationApi.Presentation\AuthenticationApi.Presentation.csproj", "{42133684-60B6-40C6-94E0-AA83905F589A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3441A6E6-AA6A-4215-A76D-F93238CD3AFB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3441A6E6-AA6A-4215-A76D-F93238CD3AFB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3441A6E6-AA6A-4215-A76D-F93238CD3AFB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3441A6E6-AA6A-4215-A76D-F93238CD3AFB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CE5546E-16FB-4220-8B9E-7DD9900BD978}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CE5546E-16FB-4220-8B9E-7DD9900BD978}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CE5546E-16FB-4220-8B9E-7DD9900BD978}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CE5546E-16FB-4220-8B9E-7DD9900BD978}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11944936-46C5-493E-9062-8EE75CF749B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11944936-46C5-493E-9062-8EE75CF749B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11944936-46C5-493E-9062-8EE75CF749B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11944936-46C5-493E-9062-8EE75CF749B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD1A15DD-7C22-2596-808B-EFEA5E134448}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD1A15DD-7C22-2596-808B-EFEA5E134448}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD1A15DD-7C22-2596-808B-EFEA5E134448}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD1A15DD-7C22-2596-808B-EFEA5E134448}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42133684-60B6-40C6-94E0-AA83905F589A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42133684-60B6-40C6-94E0-AA83905F589A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42133684-60B6-40C6-94E0-AA83905F589A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42133684-60B6-40C6-94E0-AA83905F589A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {30BD48DF-D4BF-437B-BF22-5F93B0E8632B}
+	EndGlobalSection
+EndGlobal
