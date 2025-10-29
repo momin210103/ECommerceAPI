@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "RealTimeChatApp.Client": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
